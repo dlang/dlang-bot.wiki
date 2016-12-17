@@ -18,6 +18,7 @@ Options:
 ### 2a) cache label + status events & put the open PRs in a database
 
 -> update database on new 
+
 Problem 1: we might miss an event
 
 ### 2b) on every request: query GH API for label & CI status (2 requests)
