@@ -10,8 +10,9 @@
 2a) Auth via labels
 -----------------
 
-- Only users with write permissions can add labels
-- Let dlang-bot do the merge
+- Only users with write permissions can add labels (this depends on GH not changing their permissions model in the near future)
+- Provide two labels: `auto-merge` and `auto-merge-squash` (the latter will perform a squashed merge)
+- dlang-bot has write-access and will do the merge
 
 Options:
 
