@@ -29,4 +29,5 @@ Problem 1: we might overuse the API and run in rate limitations
 ### 2c) have a cron job that checks for mergeable PRs every X minutes
 
 Problem 1: we might need to send multiple requests as we need to loop over all open PRs and the API only returns 100 results per query
-Problem 2: we need to ignore potentially failing CIs like CodeCov
+
+One problem applies to all solutions, we need to ignore potentially failing CIs like CodeCov. Would be ugly to replicate the GH settings what CI is required, but still fairly easily maintainable.
