@@ -15,12 +15,15 @@
 
 Options:
 
-a) cache label + status events & put the open PRs in a database
+### 2a) cache label + status events & put the open PRs in a database
+
 -> update database on new 
 Problem 1: we might miss an event
 
-b) on every request: query GH API for label & CI status (2 requests)
+### 2b) on every request: query GH API for label & CI status (2 requests)
+
 Problem 1: we might overuse the API and run in rate limitations
 
-c) have a cron job that checks for mergeable PRs every X minutes
+### 2c) have a cron job that checks for mergeable PRs every X minutes
+
 Problem 1: we might need to send multiple requests as we need to loop over all open PRs
