@@ -17,7 +17,7 @@ Options:
 
 ### 2a) cache label + status events & put the open PRs in a database
 
--> update database on new 
+-> update database on new events
 
 Problem 1: we might miss an event
 
@@ -27,4 +27,5 @@ Problem 1: we might overuse the API and run in rate limitations
 
 ### 2c) have a cron job that checks for mergeable PRs every X minutes
 
-Problem 1: we might need to send multiple requests as we need to loop over all open PRs
+Problem 1: we might need to send multiple requests as we need to loop over all open PRs and the API only returns 100 results per query
+Problem 2: we need to ignore potentially failing CIs like CodeCov
