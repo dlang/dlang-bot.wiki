@@ -1,3 +1,4 @@
+A mixture of 2b and 2c was eventually implemented in https://github.com/MartinNowak/dlang-bot/pull/17.
 
 1) Auth via oAuth
 -------------------------
