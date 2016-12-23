@@ -1,4 +1,5 @@
-A mixture of 2b and 2c was eventually implemented in https://github.com/dlang-bots/dlang-bot/pull/17.
+A mixture of 2b and 2c was eventually implemented in https://github.com/dlang-bots/dlang-bot/pull/17
+However instead of running a cron job permanently it listen to all `success` CI events and loops over all `auto-merge`-labelled PRs in the according repo (note that this needs to be done because CI "success" event doesn't contain a reference to the PR). To avoid overusing the API, this is throttled to happen at most every `5.minutes` per repository.
 
 1) Auth via oAuth
 -------------------------
